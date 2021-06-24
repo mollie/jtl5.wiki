@@ -6,4 +6,4 @@ After binding your Shpo-Domain with the acquired Licence, visit your Shop-Backen
 
 After the installation, you will find the Plugin under "PLUG-INS > Installed Plugins > Mollie".
 
-From here, you can proceed with the [Plugin configuration](plugin-config)
+From here, you can proceed with the [Plugin configuration](Plugin-Configuration).
