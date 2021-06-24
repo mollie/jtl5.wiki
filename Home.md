@@ -4,11 +4,11 @@ Here we will guide you trough the need to knows about the plugin fpr JTL-Shop 5.
 
 ## Installation
 
-- [Installation](installation)
+- [Installation](Installation)
 
 ## Configuration
 
-- [Plugin Configuration](plugin-config)
+- [Plugin Configuration](Plugin-Configuration)
 - [Payment Configuration](payment-config)
 - [Payment Methods](payment-methods)
 - [Webhooks](webhooks)
