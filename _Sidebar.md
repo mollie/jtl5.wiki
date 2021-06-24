@@ -6,7 +6,6 @@
 
 - [Plugin Configuration](Plugin-Configuration)
 - [Payment Configuration](Payment-Configuration)
-- [Payment Methods](Payment-Methods)
 - [Webhooks](Webhooks)
 
 ## Help
