@@ -12,4 +12,12 @@ There are 3 Modes:
 - **On, optional (Ja, optional)** - the customer will be asked, but is able to skip it
 - **On, mandatory (Ja, obligatorisch)** - the customer will be asked, but can't skip it
 
-## 
+## API
+
+> *NOT: Klarna SLice It, Klarna Pay Later*
+
+Here you can choose between the **Order API** (which uses Shipping) and the **Payment API**.
+
+## Gültigkeit in Tage (Expiry time in days)
+
+Defines, after how many days, an open Order should be canceled.
