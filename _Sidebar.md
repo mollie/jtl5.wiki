@@ -7,6 +7,7 @@
 - [Plugin Configuration](Plugin-Configuration)
 - [Payment Configuration](Payment-Configuration)
 - [Webhooks](Webhooks)
+- [Constants](Constants)
 
 ## Help
 
