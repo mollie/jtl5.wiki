@@ -11,6 +11,7 @@ Here we will guide you trough the need to knows about the plugin fpr JTL-Shop 5.
 - [Plugin Configuration](Plugin-Configuration)
 - [Payment Configuration](Payment-Configuration)
 - [Webhooks](Webhooks)
+- [Constants](Constants)
 
 ## Help
 
