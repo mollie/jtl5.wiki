@@ -22,7 +22,7 @@ There are 3 Modes:
 
 ## API
 
-> *NOT: Klarna SLice It, Klarna Pay Later*
+> *NOT: Klarna Slice It, Klarna Pay Later*
 
 Here you can choose between the **Order API** (which uses Shipping) and the **Payment API**.
 
