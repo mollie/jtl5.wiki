@@ -1,4 +1,12 @@
-Every Paymentmethod has, besides the default ones, a couple of settings:
+> You find the Payment-Method Settings in the Shop-Backend under "Administration > Payment methods"
+
+## Rename Payment-Method
+
+![Rename Payment-Methods](https://cdn.webstollen.com/plugin/ws5_mollie/rename-payment.png)
+
+## Payment-Method Settings
+
+Every Payment-Method has, besides the default ones, a couple of settings:
 
 ![Payment Settings Screenshot](https://cdn.webstollen.com/plugin/ws5_mollie/payment-settings.png)
 
