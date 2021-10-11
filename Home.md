@@ -1,6 +1,6 @@
 Welcome to the Wiki page of JTL-Shop 5 plugin for Mollie.
 
-Here we will guide you trough the need to knows about the plugin fpr JTL-Shop 5.
+Here we will guide you trough the need to knows about the plugin for JTL-Shop 5.
 
 ## Installation
 
